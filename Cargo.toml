@@ -1,0 +1,12 @@
+[package]
+name = "voice_input"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+whisper-rs = "0.16.0"
+cpal = "0.17.3"
+anyhow = "1.0"
+
+[profile.release]
+opt-level = 3
